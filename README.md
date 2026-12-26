@@ -24,6 +24,12 @@ Native color picker tools with input type="color" element.
 [-> Download here <-](./userscripts/ColorPicker.js)
 
 
+### whichprogram
+
+Check the current domain for an affiliate program offline. Use the context menu or type `!run whichprogram` in the search bar.
+
+[Download whichprogram](./userscripts/whichprogram.user.js)
+
 ## Fun things
 
 ### All images are trolls
